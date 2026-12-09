@@ -24,6 +24,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
-        uses: jdx/mise-action@v5.3.0
+        uses: jdx/mise-action@v5.5.0
       - name: Verify toolchain
         run: mise run ci
